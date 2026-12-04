@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ZIM",
-            url: "https://artifact-node.zego.cloud/generic/swiftpm/public/zim-ios/ZIM.xcframework.zip?version=3.3.0",
-            checksum: "b9f9c0f70cc5dc5def0a9f3a3f7db8cfabb99d86c36283333c7888a9f99e7a1b"
+            url: "https://artifact-node.zego.cloud/generic/swiftpm/public/zim-ios/ZIM.xcframework.zip?version=3.3.6-private.4587",
+            checksum: "fced989895b04038ab2daa8fe8e6837b05d96890d27065932a66285f7028d608"
         )
     ]
 )
